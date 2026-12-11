@@ -2,7 +2,7 @@
 # Copyright (C) 2026 VIKINGYFY
 
 #CI项目
-name: RTL9617
+name: PT1500-H10
 
 #CI计划
 on:
@@ -33,7 +33,7 @@ jobs:
       fail-fast: false
       #max-parallel: 4
       matrix:
-        CONFIG: [N60PRO]
+        CONFIG: [PT1500-H10]
         REPO_INFO:
           - {SOURCE: "crysister/rtl9617c-immortalwrt", BRANCH: "master"}
 
